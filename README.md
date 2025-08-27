@@ -1,7 +1,9 @@
 # Notes on setting up Japanese fonts/input/etc. on CachyOS
 
-## Japense keyboard layout
+## Japanese keyboard layout
+```bash
 sudo localectl set-keymap jp106
+```
 
 ## Fonts
 copy conf to ~/.config/fontconfig/fonts.conf
@@ -10,7 +12,7 @@ unzip fonts.zip
 Install in settings, or move all to ~/.fonts/ and run fc-cache -fv
 
 ## Kana input (KDE6 Wayland assumed)
-sudo paru -S fcitx5-im fcitx5-mozc
+sudo paru -S fcitx5 fcitx5-mozc
 
 KDE settings -> Keyboard -> Virtual Keyboard
 - Select fcitx5
