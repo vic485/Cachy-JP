@@ -12,7 +12,9 @@ unzip fonts.zip
 Install in settings, or move all to ~/.fonts/ and run fc-cache -fv
 
 ## Kana input (KDE6 Wayland assumed)
-sudo paru -S fcitx5 fcitx5-mozc
+```bash
+paru -S fcitx5 fcitx5-mozc fcitx5-configtool
+```
 
 KDE settings -> Keyboard -> Virtual Keyboard
 - Select fcitx5
